@@ -1,0 +1,35 @@
+{
+  "summary": {
+    "total_records": 57600,
+    "unique_categories": 12,
+    "unique_brands": 163,
+    "unique_colors": 1180,
+    "unique_materials": 15
+  },
+  "price_stats": {
+    "min": 10.5,
+    "max": 350.0,
+    "mean": 56.52836371527778
+  },
+  "sales_stats": {
+    "total_monthly_sales": 145951384,
+    "total_revenue": 8246826698.8
+  },
+  "rating_stats": {
+    "mean": 4.2476875
+  },
+  "category_distribution": {
+    "Mini dresses": 4800,
+    "Midi dresses": 4800,
+    "Maxi dresses": 4800,
+    "Party dresses": 4800,
+    "Day dresses": 4800,
+    "Evening dresses": 4800,
+    "Work dresses": 4800,
+    "Wedding guest dresses": 4800,
+    "Summer dresses": 4800,
+    "Winter dresses": 4800,
+    "Casual dresses": 4800,
+    "Formal dresses": 4800
+  }
+}

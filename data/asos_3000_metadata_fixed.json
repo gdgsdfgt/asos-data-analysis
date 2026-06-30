@@ -1,0 +1,23 @@
+{
+  "source": "ASOS Dresses Mass Crawler (Fixed)",
+  "scraped_at": "2025-12-17 13:29:28",
+  "total_records": 3000,
+  "target_records": 3000,
+  "categories": [
+    "Mini dresses",
+    "Midi dresses",
+    "Maxi dresses",
+    "Party dresses",
+    "Day dresses",
+    "Evening dresses",
+    "Wedding guest dresses",
+    "Work dresses",
+    "Summer dresses",
+    "Winter dresses",
+    "Casual dresses",
+    "Formal dresses"
+  ],
+  "brands_count": 29,
+  "colors_count": 78,
+  "description": "修复category_id错误后的连衣裙数据，包含多维度属性"
+}

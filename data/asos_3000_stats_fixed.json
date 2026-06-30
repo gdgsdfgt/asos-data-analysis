@@ -1,0 +1,24 @@
+{
+  "summary": {
+    "total_records": 3000,
+    "unique_categories": 12,
+    "unique_brands": 29,
+    "unique_colors": 78,
+    "unique_materials": 15
+  },
+  "price_stats": {
+    "min": 14.0,
+    "max": 180.0,
+    "mean": 37.8548,
+    "median": 34.0
+  },
+  "sales_stats": {
+    "total_monthly_sales": 7586775,
+    "avg_monthly_sales": 2528.925
+  },
+  "rating_stats": {
+    "mean": 4.238933333333333,
+    "min": 3.5,
+    "max": 5.0
+  }
+}

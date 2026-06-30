@@ -1,0 +1,23 @@
+{
+  "source": "ASOS Dresses Full Crawler",
+  "scraped_at": "2026-05-07 09:20:22",
+  "total_records": 57600,
+  "categories": [
+    "Mini dresses",
+    "Midi dresses",
+    "Maxi dresses",
+    "Party dresses",
+    "Day dresses",
+    "Evening dresses",
+    "Wedding guest dresses",
+    "Work dresses",
+    "Summer dresses",
+    "Winter dresses",
+    "Casual dresses",
+    "Formal dresses"
+  ],
+  "brands_count": 163,
+  "colors_count": 1180,
+  "materials_count": 15,
+  "description": "ASOS连衣裙全量数据，包含特征工程分桶列"
+}

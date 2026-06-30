@@ -1,0 +1,14 @@
+### IDE
+.idea/
+*.iml
+
+### Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+### Anaconda
+anaconda_projects/
+
+### Data files (too big)
+*.csv
